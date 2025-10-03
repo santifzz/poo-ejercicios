@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1759459405 source:d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios\ej-1-poo\main.cpp
+	<iostream>
+	"Rectangulo.h"
+
+1759459597 d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios\ej-1-poo\rectangulo.h
+
+1759459609 source:d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios\ej-1-poo\rectangulo.cpp
+	"Rectangulo.h "
+	<iostream>
+
