@@ -1,0 +1,47 @@
+# depslib dependency file v1.0
+1760152404 source:d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\main.cpp
+	<iostream>
+	"Martillo.h"
+	"Destornillador.h"
+	"Taladro.h"
+	"TaladroPercutor.h"
+
+1760029048 source:d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\martillo.cpp
+	"Martillo.h"
+	<iostream>
+
+1760034291 d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\martillo.h
+	<string>
+	"Herramienta.h"
+
+1760034291 source:d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\herramienta.cpp
+	"Herramienta.h"
+	<iostream>
+
+1760028923 d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\herramienta.h
+	<string>
+
+1760035152 source:d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\destornillador.cpp
+	"Destornillador.h"
+	<iostream>
+
+1760035152 d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\destornillador.h
+	<string>
+	"Herramienta.h"
+
+1760075063 source:d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\taladro.cpp
+	"Taladro.h"
+	<iostream>
+
+1760151783 d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\taladro.h
+	<string>
+	"Herramienta.h"
+
+1760152642 source:d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\taladropercutor.cpp
+	<iostream>
+	"TaladroPercutor.h"
+	"Taladro.h"
+
+1760152169 d:\users\fleon\onedrive\documents\utn frgp tup\2do cuatrimestre\programación ii\u3 - programacion orientada a objetos\poo-ejercicios-herencia\ej-1-herencia\taladropercutor.h
+	"Taladro.h"
+
