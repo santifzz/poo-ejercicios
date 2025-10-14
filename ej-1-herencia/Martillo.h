@@ -7,7 +7,7 @@ class Martillo : public Herramienta{
 private:
     std::string tipoCabeza;
 public:
-    Martillo(float _peso, float _longitud, std::string _tipoCabeza);
+    Martillo(float _peso, float _longitud, float _precioDeCompra, std::string _tipoCabeza);
 
     void setTipoCabeza(std::string _tipoCabeza);
 

@@ -8,7 +8,7 @@ using namespace std;
 
 int main()
 {
-    Martillo m1(0.5, 17, "de bola");
+    Martillo m1(0.5, 17, 32, "de bola");
     m1.mostrarInformacion();
 
     Destornillador d1(0.2, 23, "estrella");
@@ -17,7 +17,7 @@ int main()
     Taladro t1(12, 34, 234);
     t1.mostrarInformacion();
 
-    TaladroPercutor tp1(15, 4, 7.1, 15.267);
+    TaladroPercutor tp1(15, 4, 7.1, 15267);
     tp1.mostrarInformacion();
 
     return 0;
